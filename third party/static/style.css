@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 550px;
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+}
+
+.quote-box {
+    background: #f8fafc;
+    border-left: 5px solid #3b82f6;
+    padding: 20px;
+    border-radius: 0 12px 12px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.quote {
+    font-size: 20px;
+    font-style: italic;
+    color: #1e293b;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.author {
+    font-size: 15px;
+    font-weight: bold;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+/* हिस्ट्री सेक्शन की स्टाइलिंग */
+.history-section h3 {
+    font-size: 16px;
+    color: #475569;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+.history-list {
+    max-height: 200px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.history-item {
+    padding: 12px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.hist-quote {
+    font-size: 14px;
+    color: #334155;
+    margin: 0 0 5px 0;
+}
+
+.hist-author {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 0;
+    font-weight: bold;
+}
+
+.no-history {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+}

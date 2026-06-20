@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator with History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Wisdom Generator 🌟</h2>
+        
+        <div class="quote-box">
+            <p class="quote">"{{ current_quote }}"</p>
+            <p class="author">- {{ current_author }}</p>
+            
+            <form action="/next" method="POST">
+                <button type="submit" class="btn">Next Quote ➡️</button>
+            </form>
+        </div>
+
+        <div class="history-section">
+            <h3>Recent Quotes History</h3>
+            <div class="history-list">
+                {% for item in history %}
+                <div class="history-item">
+                    <p class="hist-quote">"{{ item[0] }}"</p>
+                    <p class="hist-author">- {{ item[1] }}</p>
+                </div>
+                {% else %}
+                <p class="no-history">No history yet. Click Next to generate!</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</body>
+</html>
